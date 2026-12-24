@@ -26,6 +26,16 @@ MemoFlash es una aplicación web de una sola pantalla construida con React y Vit
   <img src="docs/screenshots/tablero.png" width="720" alt="Tablero de MemoFlash en dificultad Fácil (4x4), tema Emojis, modo 1 Jugador, con marcador en cero y dock de navegación inferior" />
 </p>
 
+### 📱 Más capturas
+
+Las partidas se jugaron de forma automática para la captura; las puntuaciones no son representativas. Pulsa una imagen para verla en grande.
+
+| | |
+|:---:|:---:|
+| <a href="docs/screenshots/partida-medio-animales.png"><img src="docs/screenshots/partida-medio-animales.png" alt="Tablero de 24 cartas con cinco parejas de animales descubiertas" width="420" /></a><br /><sub>Nivel Medio (4x6), tema Animales, con combo x5</sub> | <a href="docs/screenshots/uno-contra-uno.png"><img src="docs/screenshots/uno-contra-uno.png" alt="Tablero de banderas con marcadores de Jugador 1 y Jugador 2" width="420" /></a><br /><sub>1 contra 1 local con el tema Banderas; turno del Jugador 2</sub> |
+| <a href="docs/screenshots/victoria.png"><img src="docs/screenshots/victoria.png" alt="Mensaje Juego Terminado con confeti y puntuación total" width="420" /></a><br /><sub>Victoria con tiempo, puntuación y confeti</sub> | <a href="docs/screenshots/perfil.png"><img src="docs/screenshots/perfil.png" alt="Ventana Editar Perfil con nombre y ocho avatares" width="420" /></a><br /><sub>Perfil local: nombre y avatar</sub> |
+| <a href="docs/screenshots/estadisticas-tema-claro.png"><img src="docs/screenshots/estadisticas-tema-claro.png" alt="Estadísticas con victorias, partidas y tiempo total en tema claro" width="420" /></a><br /><sub>Estadísticas acumuladas, en tema claro</sub> | <a href="docs/screenshots/movil.png"><img src="docs/screenshots/movil.png" alt="Tablero 4x4 en pantalla de móvil" width="200" /></a><br /><sub>Tablero en el móvil</sub> |
+
 ## ✨ Características
 
 | Característica | Detalle |
